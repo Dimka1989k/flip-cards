@@ -1,13 +1,82 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/png" href="/icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>flip-cards</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>FlipCard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />   
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Alumni+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.css"
+      integrity="sha512-gnAN+RgTMylunXI7AMg+PtcUGpKZFkZJoFIkAWvdPFRrFJz3p2tx4+9xbjILRfN7CzoViMgS8vSf06fSQzWZjA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body data-theme="light">
+    <header class="header">
+      <div class="header-content">
+        <h1>Frozen Realm</h1>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">Gallery</a>
+          <a href="#">Legends</a>
+          <a href="#">About</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle">
+          <img src="./src/images/sun.png" class="sun" alt="sun" />
+          <img src="./src/images/moon.png" class="moon" alt="moon" />
+        </button>
+      </div>
+    </header>
+    <div class="fog">
+      <div></div>
+    </div>
+    <div class="container">
+      <div class="cards">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./src/images/img1.jpg" alt="img1" />
+            </div>
+            <div class="flip-card-back">
+              <img src="./src/images/img2.jpg" alt="img2" />
+            </div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./src/images/img3.jpg" alt="img3" />
+            </div>
+            <div class="flip-card-back">
+              <img src="./src/images/img6.jpg" alt="img4" />
+            </div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./src/images/img5.jpg" alt="img5" />
+            </div>
+            <div class="flip-card-back">
+              <img src="./src/images/img4.jpg" alt="img6" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>© 2025 Frozen Realm — A World Beyond The Mist</p>
+    </footer>
+    <script src="/src/sounds.js"></script>
+    <script src="/src/main.js"></script>
   </body>
 </html>
